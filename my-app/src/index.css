@@ -1,0 +1,19 @@
+:root {
+  --bg: #121418;
+  --surface: #1c2027;
+  --border: #2d333d;
+  --text: #f5f7fa;
+  --text-muted: #8b94a3;
+  --primary: #2563eb;
+  --primary-hover: #4f8cff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    padding: 0%;
+    margin: 0%;
+    background: var(--bg);
+}
